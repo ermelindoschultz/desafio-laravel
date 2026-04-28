@@ -1,6 +1,10 @@
 # Desafio Laravel
 
-Aplicacao Laravel 12 com Inertia + Vue para listar veiculos e expor uma API REST de veiculos.
+Este repositorio foi criado por mim como um desafio tecnico em Laravel 12 com Inertia + Vue.
+
+Ele foi pensado para avaliar e treinar habilidades praticas de desenvolvimento, incluindo ORM, API REST, evolucao de features e interface com Vue.
+
+Tambem e um desafio publico para qualquer pessoa que queira praticar para entrevistas tecnicas com Laravel.
 
 ## Requisitos
 
